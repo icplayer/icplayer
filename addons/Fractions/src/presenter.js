@@ -390,7 +390,8 @@ function AddonFractions_create(){
             addonWidth: parseInt(model.Width, 10),
             addonHeight: parseInt(model.Height, 10),
             addonId: model.ID,
-            isNotActivity: ModelValidationUtils.validateBoolean(model.isNotActivity)
+            isNotActivity: ModelValidationUtils.validateBoolean(model.isNotActivity),
+            isSelectingFromRightToLeft: ModelValidationUtils.validateBoolean(model.selectFromRightToLeft)
         };
     };
 
@@ -1263,12 +1264,26 @@ function AddonFractions_create(){
         showAnswersTo(presenter.configuration.correctAnswer);
     };
 
+    presenter.getShowAnswersElementsOrder = function () {
+        const order = [];
+        for (let j = 1; j < presenter.currentSelected.item.length; j++) {
+            order.push(j);
+        }
+
+        if (presenter.configuration.isSelectingFromRightToLeft) {
+            order.reverse();
+        }
+
+        return order;
+    };
+
     function showAnswersTo(number) {
         if (number != Counter){
             presenter.clear()
+            const order = presenter.getShowAnswersElementsOrder();
             let k = 0;
             if (Counter < number){
-                for (let j = 1; j < presenter.currentSelected.item.length; j++){
+                order.forEach(function (j) {
                     if (presenter.currentSelected.item[j] === true) {
                         presenter.markCorrectAnswerAsSelected(j);
                     }
@@ -1277,16 +1292,16 @@ function AddonFractions_create(){
                         presenter.markCorrectAnswerAsSelected(j);
                         k++;
                     }
-                }
+                });
             } else {
-                for (let j = 1; j < presenter.currentSelected.item.length; j++){
+                order.forEach(function (j) {
                     if (presenter.currentSelected.item[j] === true) {
                         if (k != number){
                             presenter.markCorrectAnswerAsSelected(j);
                             k++;
                         }
                     }
-                }
+                });
             }
         }
         presenter.addShowAnswersClass();

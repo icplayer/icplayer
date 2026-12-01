@@ -1649,6 +1649,7 @@ var ice_dictionary_mx = {
 	"Fractions_property_stroke_width": "Grosor del trazo",
 	"Fractions_property_is_not_activity": "No es actividad",
 	"Fractions_property_is_disable": "Inhabilitar",
+	"Fractions_property_select_from_right_to_left": "Select from right to left",
 	"Fractions_property_is_select": "Imagen para las piezas seleccionadas",
 	"Fractions_property_is_deselect": "Imagen para las piezas no seleccionadas",
 	"Fractions_property_square_parts": "Square parts",

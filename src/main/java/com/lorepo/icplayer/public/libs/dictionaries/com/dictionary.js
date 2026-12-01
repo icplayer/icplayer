@@ -1653,6 +1653,7 @@ var ice_dictionary_en = {
 	"Fractions_property_stroke_width": "Stroke width",
 	"Fractions_property_is_not_activity": "Is not an activity",
 	"Fractions_property_is_disable": "Is disabled",
+	"Fractions_property_select_from_right_to_left": "Select from right to left",
     "Fractions_property_is_select": "Image for selected parts",
     "Fractions_property_is_deselect": "Image for deselected parts",
 	"Fractions_property_circle_parts": "Circle parts",

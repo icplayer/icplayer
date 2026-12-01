@@ -1640,6 +1640,7 @@ var ice_dictionary_bl = {
 	"Fractions_property_stroke_width": "Широчина на четката",
 	"Fractions_property_is_not_activity": "Не е задача с оценка",
 	"Fractions_property_is_disable": "Изключи",
+	"Fractions_property_select_from_right_to_left": "Select from right to left",
     "Fractions_property_is_select": "Изображение при маркиране на части",
     "Fractions_property_is_deselect": "Изображение при размаркиране на части",
 	"Fractions_property_circle_parts": "Части на кръга",
