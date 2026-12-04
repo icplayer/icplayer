@@ -1649,6 +1649,7 @@ var ice_dictionary_pl = {
 	"Fractions_property_stroke_width": "Szerokość kreski",
 	"Fractions_property_is_not_activity": "Nie jest ćwiczeniem",
 	"Fractions_property_is_disable": "Jest wyłączony",
+	"Fractions_property_select_from_right_to_left": "Zaznaczaj od prawej do lewej",
     "Fractions_property_is_select": "Obraz dla zaznaczonych części",
     "Fractions_property_is_deselect": "Obraz dla odznaczonych części",
 	"Fractions_property_square_parts": "Części kwadratu",

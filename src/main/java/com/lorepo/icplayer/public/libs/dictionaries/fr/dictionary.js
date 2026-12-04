@@ -1650,6 +1650,7 @@ var ice_dictionary_fr = {
     "Fractions_property_stroke_width": "Largeur du trait",
     "Fractions_property_is_not_activity": "N'est pas un exercice",
     "Fractions_property_is_disable": "Est désactivé",
+    "Fractions_property_select_from_right_to_left": "Select from right to left",
     "Fractions_property_is_select": "Image pour les parties sélectionnées",
     "Fractions_property_is_deselect": "Image pour les parties non sélectionnées",
     "Fractions_property_square_parts": "Square parts",
