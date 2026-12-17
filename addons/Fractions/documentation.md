@@ -64,6 +64,10 @@ This addon allows users to create activities that include parts of two geometric
         <td>Disables the addon.</td>
     </tr>
 <tr>
+        <td>Select from right to left</td>
+        <td>When checked, in the Show Answers and Gradual Show Answers modes the parts are selected starting from the last element (from right to left, i.e. from the end to the beginning) instead of from the first one.</td>
+    </tr>
+<tr>
         <td>Image for selected parts</td>
         <td>An image displayed when a part is selected.
 <p><em>This property allows online resources. <a href="/doc/page/Online-resources">Find out more »</a></em></p></td>
