@@ -611,7 +611,7 @@
         this.setViewValue.call(this, "");
         this.sendItemReturnedEvent();
         this.sendItemDraggedEvent();
-        ui.helper.css('z-index',100);
+        ui.helper.zIndex(100);
         this.$view.removeClass('gapFilled');
     };
 
@@ -656,9 +656,7 @@
      * @method destroyDraggableProperty
      */
     DraggableDroppableObject.prototype.destroyDraggableProperty = function () {
-        if (this.$view.draggable("instance") != null) {
-            this.$view.draggable("destroy");
-        }
+        this.$view.draggable("destroy");
     };
 
     /**
