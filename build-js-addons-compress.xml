@@ -19,6 +19,7 @@
     <property name="libs.dictionaries.destination.file" location="${build.dist.folder}/libs.dictionaries.min.js"/>
     <property name="libs.jqplot.destination.file" location="${build.dist.folder}/libs.jqplot.min.js"/>
     <property name="libs.jquery.destination.file" location="${build.dist.folder}/libs.jquery.min.js"/>
+    <property name="libs.jquery-security-hotfix.destination.file" location="${build.dist.folder}/libs.jquery-security-hotfix.min.js"/>
     <property name="libs.math.destination.file" location="${build.dist.folder}/libs.math.min.js"/>
     <property name="libs.RecordRTC.destination.file" location="${build.dist.folder}/libs.RecordRTC.min.js"/>
     <property name="libs.lame.destination.file" location="${build.dist.folder}/libs.lame.min.js"/>
@@ -98,6 +99,7 @@
         <antcall target="js.concatenate.dictionaries"/>
         <antcall target="js.concatenate.jqplot"/>
         <antcall target="js.concatenate.jquery"/>
+        <antcall target="js.concatenate.jquery-security-hotfix"/>
         <antcall target="js.concatenate.math"/>
         <antcall target="js.concatenate.RecordRTC"/>
         <antcall target="js.concatenate.lame"/>
@@ -179,6 +181,8 @@
         <concat destfile="${libs.jquery.destination.file}" fixlastline="yes" encoding="UTF-8" outputencoding="UTF-8">
             <filelist>
                 <file name="${build.temp.folder}/jquery-ui.js"/>
+                <!-- Must directly follow jquery-ui.js: patches jQuery UI 1.8.20 before any plugin or widget uses it -->
+                <file name="${build.temp.folder}/jquery-ui-1.8.20-hotfixes.js"/>
                 <file name="${build.temp.folder}/jquery-csv.js"/>
                 <file name="${build.temp.folder}/jquery.dotimeout.js"/>
                 <file name="${build.temp.folder}/jquery.imgpreload.js"/>
@@ -195,6 +199,12 @@
             </filelist>
         </concat>
         <echo>Concatenating jquery's js files ended with: SUCCESS</echo>
+    </target>
+
+    <target name="js.concatenate.jquery-security-hotfix" description="Adds jQuery 1.7.1 security hotfix JavaScript lib">
+        <echo>Copy jQuery security hotfix js file</echo>
+        <copy file="${build.temp.folder}/jquery-1.7.1-security-hotfix.js" tofile="${libs.jquery-security-hotfix.destination.file}"/>
+        <echo>Copying jQuery security hotfix js file ended with: SUCCESS</echo>
     </target>
 
     <target name="js.concatenate.math" description="Adds math JavaScript lib">

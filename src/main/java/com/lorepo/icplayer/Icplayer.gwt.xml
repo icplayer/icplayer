@@ -14,6 +14,8 @@
     <stylesheet src="theme/player.css"/>
     <stylesheet src="libs/jquery-ui.css"/>
     <stylesheet src="libs/TreeGrid/css/jquery.treegrid.css"/>
+    <!--Patches the jQuery 1.7.1 provided by the host page; has to be loaded before any other lib that uses jQuery-->
+    <script src="build/dist/libs.jquery-security-hotfix.min.js"/>
     <script src="build/dist/libs.other.min.js"/>
     <script src="build/dist/libs.ace.min.js"/>
     <script src="build/dist/libs.blockly.min.js"/>
